@@ -10,7 +10,11 @@ Este proyecto consiste en el diseño e implementación de una red pequeña desde
 -Configuracion HOSTNAME S1
 
 switch > enable
+
 switch# configure terminal
+
 Enter configuration commands, one per line. End with CNTL/Z
+
 switch(config)# hostname S1
+
 S1(config)#
